@@ -1,0 +1,16 @@
+# Git ignore for the OS term project.
+#
+# jobs.log and out/ are runtime artifacts: they must NOT be committed
+# (see Details 2 §8.5).
+
+jobs.log
+out/
+*.o
+server
+worker
+client
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
