@@ -37,8 +37,7 @@ clean:
 
 # Self-check: our own tests (server and worker in two temp folders).
 test: all
-	bash tests/run_rows.sh
-	bash tests/concurrency.sh
+	bash tests/run_tests.sh
 
 # Run the built system locally (server + worker on localhost for a smoke test).
 # Not a substitute for the two-machine fair demo, but useful for development.
