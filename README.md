@@ -42,7 +42,7 @@ after `kill -9` and restart.
 | Component | Owner | Files |
 |-----------|-------|-------|
 | Protocol & client | U2410263 Usubjanov Avazbek | `src/client.c`, `src/protocol.[ch]` |
-| Scheduler & policy | U2410301 Akramov Muhammadqodir | `src/server.c` |
+| Scheduler & policy | U2410301 Akramov Muhammadqodir | `src/server.c`, `src/job.c`, `src/job.h` |
 | Worker & limits | U2410262 Javoxir Usmonov | `src/worker.c` |
 | Durability & recovery | U2410270 Xamroboyev Firdavs | `src/server.c`, `src/journal.h` |
 | Operations & report | U2410283 Xolmatjonov Abdug'ani | `Makefile`, `README.md` |
